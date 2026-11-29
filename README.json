@@ -45,7 +45,7 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-13T04:31:48Z",
-                "open_issues": 20,
+                "open_issues": 21,
                 "owner": "antigenomics",
                 "repo": "vdjdb-db",
                 "stars": 159,
@@ -1278,8 +1278,8 @@
                 "id": 33150343,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T21:22:53Z",
-                "open_issues": 8,
+                "last_commit": "2026-11-29T14:56:14Z",
+                "open_issues": 6,
                 "owner": "openvax",
                 "repo": "topiary",
                 "stars": 31,
@@ -2386,7 +2386,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T23:21:07.359Z",
+    "last_updated": "2026-11-29T23:41:35.393Z",
     "original_repository_info": {
       "archived": false,
       "description": "📚 Tools and databases for analyzing HLA and VDJ genes.",
